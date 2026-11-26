@@ -17,7 +17,7 @@ export const site = {
   email: 'info@indigo-int.co.uk',
   credit: {
     name: 'Jake Lowy',
-    href: 'https://jakelowy.webflow.io',
+    href: 'https://jakelowy.co.uk',
   },
 };
 
